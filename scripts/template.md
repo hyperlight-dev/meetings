@@ -1,4 +1,4 @@
-# Hyperlight Community Meeting agenda
+# Hyperlight Community Meeting agenda {{DATE}}
 
 ## Attendance
 
